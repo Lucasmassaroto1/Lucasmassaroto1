@@ -29,7 +29,7 @@ $ ls stack/ferramentas
 Git  Docker  VSCode  Insomnia  npm
 
 $ cat contato.txt
-instagram : @lucasmassaroto17
+instagram : @lusm.tech
 tiktok    : @lucasmassaroto1
 email     : lucasmassaroto17@gmail.com
 

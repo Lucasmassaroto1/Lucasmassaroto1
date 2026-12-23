@@ -49,7 +49,7 @@ def montar_linhas(idade: int):
         ("out", "Git  Docker  VSCode  Insomnia  npm"),
         ("blank", ""),
         ("cmd", "cat contato.txt"),
-        ("out", "instagram : @lucasmassaroto17"),
+        ("out", "instagram : @lusm.tech"),
         ("out", "tiktok    : @lucasmassaroto1"),
         ("out", "email     : lucasmassaroto17@gmail.com"),
         ("blank", ""),
